@@ -1,0 +1,46 @@
+
+# Python environments
+.venv/
+.venv310/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE
+.idea/
+.vscode/
+
+# Datasets and images
+data/
+dataset/
+captures/
+my-images/
+photos-test/
+
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+
+# Model weights
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Reports and generated outputs
+reports/
+logs/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
